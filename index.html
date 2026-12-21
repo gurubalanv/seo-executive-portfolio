@@ -986,7 +986,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
 
 /* design pass: split hero, even service rows, quieter spheres, boxed skills */
 .hero-text{min-width:0}
-.scene{position:relative;margin:2.4rem auto 0;width:min(26rem,100%)}
+.scene{display:none;position:relative}
 .scene svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--sans)}
 .sc-shadow{fill:#000;opacity:.3}
 .sc-base{fill:#1e2025;fill-opacity:.9}
@@ -1028,7 +1028,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
 @keyframes sc-blink{50%{opacity:0}}
 @keyframes sc-draw{0%{stroke-dashoffset:1}55%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
 @keyframes sc-row{0%{transform:translateY(0)}14%{transform:translateY(20px)}28%{transform:translateY(40px)}42%{transform:translateY(60px)}57%{transform:translateY(80px)}71%{transform:translateY(100px)}85%{transform:translateY(120px)}}
-@media (min-width:1021px){
+@media (min-width:1021px) and (hover:hover) and (pointer:fine){
   .hero-in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);column-gap:2.5rem;align-items:center}
   .hero-text{text-align:left}
   .hero-text h1{margin-left:0;margin-right:0;font-size:clamp(3.4rem,6.2vw,5.4rem)}
@@ -1038,7 +1038,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
   .hero-text .sub{margin-left:0;margin-right:0}
   .hero-text .cta{justify-content:flex-start}
   .hero-text .social.in-hero{justify-content:flex-start}
-  .scene{margin:0 0 0 auto;width:min(100%,29rem)}
+  .scene{display:block;margin:0 0 0 auto;width:min(100%,29rem)}
   .hero-in .hfacts,.hero-in .cue{grid-column:1/-1}
 }
 
@@ -1063,7 +1063,6 @@ body::after{mix-blend-mode:normal;opacity:.035}
 .pcard .pname{font:500 1.7rem/1.15 var(--sans);letter-spacing:-.025em}
 .pcard .prole{font:400 .98rem/1.4 var(--sans)}
 .paused .scene *,html.is-scrolling .scene *{animation-play-state:paused}
-@media (max-width:640px){.scene{display:none}}
 @media (prefers-reduced-motion:reduce){.scene *{animation:none!important}}
 .contact .cgrid h2{font-size:clamp(2rem,3.5vw,2.75rem);text-wrap:balance}
 
