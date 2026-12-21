@@ -679,7 +679,9 @@ h1 .nm{white-space:nowrap;color:#f6f6f2}
 h1 .role-line{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:.9rem;font-size:clamp(1.2rem,2.8vw,2rem);font-weight:400;letter-spacing:-.015em;line-height:1.2;color:#d2d2ce;min-height:1.3em}
 h1 .role-line::before,h1 .role-line::after{content:"";flex:none;width:clamp(1.4rem,5vw,3.4rem);height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.42))}
 h1 .role-line::after{transform:scaleX(-1)}
-.role-line .caret{display:inline-block;width:2px;height:.95em;margin-left:4px;background:#e8e8e4;vertical-align:-.1em;animation:blink .6s steps(1) infinite}
+#role{display:inline-block;transition:opacity .36s ease,transform .36s var(--ease),filter .36s ease}
+#role.out{opacity:0;transform:translateY(-.35em);filter:blur(4px)}
+.nw{white-space:nowrap}
 .rule{display:block;position:relative;width:min(26rem,72%);height:1px;margin:1.7rem auto 0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent)}
 .rule i{position:absolute;top:-2px;left:0;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 12px 2px rgba(255,255,255,.55);animation:travel 3.3s ease-in-out infinite alternate}
 @keyframes travel{0%{left:0;opacity:0}15%,85%{opacity:1}100%{left:calc(100% - 5px);opacity:0}}
@@ -1072,7 +1074,6 @@ h1 .nm,.hfacts b,.stat strong{color:#f7f1e6}
 h1 .role-line,.sub,.rd,.about-text p,.more li,.more p,.chips li,.xhead .c,.src,.btn.dim,.jitem .yr,.tbar{color:#d9d2c6}
 .btn,.btn.dim:hover,.chips li:hover,.tab[aria-selected="true"],.dt.on,.site b,.social a,.medal .mono,.itab.on{color:#f7f1e6}
 .sub b{color:#f7f1e6}
-.role-line .caret{background:#f7f1e6}
 .band span:nth-child(even){color:rgba(247,241,230,.92)}
 .band span{-webkit-text-stroke-color:rgba(247,241,230,.34)}
 .strip span{color:#8c8477}
@@ -1152,9 +1153,9 @@ h1 .role-line,.sub,.rd,.about-text p,.more li,.more p,.chips li,.xhead .c,.src,.
     <div class="wrap hero-in">
       <div class="hero-text">
       <p class="pill stage"><i></i>SEO Executive at Fenizo Technologies</p>
-      <h1 class="stage"><span class="sr">Gurubalan V – SEO Executive and Full Stack Java Developer</span><span class="nm" aria-hidden="true">Gurubalan V</span><span class="role-line" aria-hidden="true"><span class="rl"><span id="role">SEO Executive</span><span class="caret"></span></span></span></h1>
+      <h1 class="stage"><span class="sr">Gurubalan V – SEO Executive and Full Stack Java Developer</span><span class="nm" aria-hidden="true">Gurubalan V</span><span class="role-line" aria-hidden="true"><span class="rl"><span id="role">SEO Executive</span></span></span></h1>
       <span class="rule stage" aria-hidden="true"><i></i></span>
-      <p class="sub stage">Based in Madurai. I work on both sides of a website: <b>SEO</b> that helps people find it, and <b>full-stack development</b> with Java, Spring Boot and React that builds it.</p>
+      <p class="sub stage">Based in Madurai. I work on both sides of a website: <b>SEO</b> that helps people find it, and <b><span class="nw">full-stack</span> development</b> with Java, Spring Boot and React that builds it.</p>
       <div class="cta stage">
         <a class="btn" href="#experience">View experience</a>
         <a class="btn dim" href="#contact">Get in touch</a>
@@ -1606,14 +1607,13 @@ h1 .role-line,.sub,.rd,.about-text p,.more li,.more p,.chips li,.xhead .c,.src,.
     }).join('');
   }
   var roles=['SEO Executive','Full Stack Java Developer','Technical SEO','Spring Boot and React','Keyword Research','REST APIs and MySQL'];
+  /* whole words only, so a half-typed word is never on screen */
   function cycleRoles(){
-    var r=0, n=roles[0].length, del=true;
-    (function tick(){
-      var word=roles[r], delay;
-      if(!del){roleEl.textContent=word.slice(0,++n);delay=42;if(n===word.length){del=true;delay=1100}}
-      else{roleEl.textContent=word.slice(0,--n);delay=22;if(n===0){del=false;r=(r+1)%roles.length;delay=220}}
-      setTimeout(tick,delay);
-    })();
+    var r=0;
+    setInterval(function(){
+      roleEl.classList.add('out');
+      setTimeout(function(){r=(r+1)%roles.length;roleEl.textContent=roles[r];roleEl.classList.remove('out')},380);
+    },2400);
   }
   if(reduce){stages.forEach(function(el){el.classList.add('in')})}
   else{
