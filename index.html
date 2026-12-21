@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gurubalan V – SEO Executive in Madurai | Keyword Research, Technical SEO, Java</title>
-<meta name="claude:search" content="A minimal, professional personal portfolio website for an SEO Executive who also has Java full-stack training. Charcoal black page with a neutral frosted-glass look, floating glass cards and a centered hero over an animated smoky silk background, a self-typing role, glass buttons, a scrolling tools strip, service cards, count-up stats, an expandable work experience table, eight project cards, skill chips, education and a contact section. Also called a resume site or online CV.">
-<meta name="description" content="Gurubalan V is an SEO Executive at Fenizo Technologies, Madurai. B.Tech IT graduate who handles keyword research, on-page and technical SEO, content, GA4 and Search Console, and also builds with Java, Spring Boot and React.">
+<title>Gurubalan V – SEO Executive and Full Stack Java Developer, Madurai</title>
+<meta name="claude:search" content="A minimal, professional personal portfolio website giving equal weight to SEO work and Java full-stack development. Charcoal black page with a neutral frosted-glass look, floating glass cards and a centered hero over an animated smoky silk background, a self-typing role, glass buttons, a scrolling tools strip, service cards, count-up stats, an expandable work experience table, eight project cards, skill chips, education and a contact section. Also called a resume site or online CV.">
+<meta name="description" content="Gurubalan V, Madurai: SEO Executive at Fenizo Technologies and Full Stack Java Developer. Technical SEO, keyword research, content and GA4, plus Java, Spring Boot, React and MySQL.">
 <meta name="theme-color" content="#171717">
 <link rel="canonical" href="https://teejayguru.github.io/seo-executive-portfolio/">
-<meta property="og:title" content="Gurubalan V – SEO Executive">
-<meta property="og:description" content="SEO Executive with a Java full-stack background. Madurai, India.">
+<meta property="og:title" content="Gurubalan V – SEO Executive and Full Stack Java Developer">
+<meta property="og:description" content="SEO and Java full-stack development. Madurai, India.">
 <meta property="og:type" content="profile">
 <script type="application/ld+json">
 {
@@ -17,6 +17,7 @@
   "@type": "Person",
   "name": "Gurubalan V",
   "jobTitle": "SEO Executive",
+  "knowsAbout": ["Search engine optimization", "Java", "Spring Boot", "React.js", "MySQL"],
   "worksFor": { "@type": "Organization", "name": "Fenizo Technologies" },
   "email": "mailto:gurubalanvbtech@gmail.com",
   "telephone": "+918270931278",
@@ -957,6 +958,132 @@ body::after{mix-blend-mode:normal;opacity:.035}
 .social.in-hero a{padding:0;width:2.9rem;height:2.9rem}
 .foot{flex-wrap:wrap;gap:1rem;align-items:center}
 
+/* equal weight: extra service cards and second process row */
+@media (min-width:1021px){.b5,.b6{grid-column:span 3}}
+.loop{font-size:1.35rem;font-weight:500;letter-spacing:-.02em;text-align:center;margin:0 0 1.6rem}
+.steps+.loop{margin-top:3.5rem}
+.shot.resp{height:13rem;padding:1.1rem;display:flex;gap:.9rem;align-items:flex-end;justify-content:center}
+.resp .scr{border:1px solid rgba(255,255,255,.25);border-radius:10px;background:rgba(255,255,255,.04);padding:.55rem;display:flex;flex-direction:column;gap:.45rem}
+.resp .desk{flex:1;max-width:18rem;height:100%}
+.resp .phone{width:4.6rem;height:82%}
+.resp i{display:block;border-radius:5px;background:rgba(255,255,255,.14)}
+.resp .bar{height:.5rem;width:45%}
+.resp .hero-b{flex:1;background:linear-gradient(110deg,rgba(255,255,255,.1) 30%,rgba(255,255,255,.3) 50%,rgba(255,255,255,.1) 70%);background-size:220% 100%;animation:sweep 2.4s linear infinite}
+.resp .desk span{display:flex;gap:.45rem}
+.resp .desk span i{flex:1;height:2.2rem}
+.resp .row{height:.8rem}
+@keyframes sweep{from{background-position:120% 0}to{background-position:-100% 0}}
+.shot.data{height:13rem;padding:1rem;display:flex;flex-direction:column;gap:.8rem;justify-content:center;font:.78rem/1.5 ui-monospace,Consolas,Menlo,monospace}
+.data .req{display:flex;gap:.6rem;align-items:center;padding:.45rem .65rem;border:1px solid rgba(255,255,255,.18);border-radius:8px}
+.data .req b{font-weight:600}
+.data .req em{margin-left:auto;font-style:normal;color:var(--muted)}
+.data .tbl{display:grid;grid-template-columns:2.5rem 1fr 1.2fr;border:1px solid rgba(255,255,255,.14);border-radius:8px;overflow:hidden}
+.data .tbl span{padding:.3rem .6rem;border-top:1px solid rgba(255,255,255,.08);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.data .tbl .h{border-top:0;background:rgba(255,255,255,.08);color:var(--muted)}
+.data .ill{color:var(--muted);font-size:.72rem;text-align:right}
+.paused .resp .hero-b,html.is-scrolling .resp .hero-b{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.resp .hero-b{animation:none}}
+
+/* design pass: split hero, even service rows, quieter spheres, boxed skills */
+.hero-text{min-width:0}
+.scene{position:relative;margin:2.4rem auto 0;width:min(26rem,100%)}
+.scene svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--sans)}
+.sc-shadow{fill:#000;opacity:.3}
+.sc-base{fill:#1e2025;fill-opacity:.9}
+.sc-glass{fill:url(#scg);stroke:rgba(255,255,255,.3);stroke-width:1}
+.sc-ring{fill:none;stroke:rgba(255,255,255,.14);stroke-dasharray:2 9;transform-box:fill-box;transform-origin:center;animation:sc-spin 40s linear infinite}
+.sc-dot{fill:rgba(255,255,255,.32)}
+.sc-tab{fill:rgba(255,255,255,.09)}
+.sc-rule{fill:none;stroke:rgba(255,255,255,.1)}
+.sc-small{fill:#aab1bd;font-size:11.5px}
+.sc-bright{fill:#e9edf2}
+.sc-note{fill:#7d8593;font-size:9.5px;text-anchor:end}
+.sc-code,.sc-num{font:11.5px ui-monospace,"Cascadia Code",Consolas,Menlo,monospace;fill:#d9dde3}
+.sc-num{fill:#69707d}
+.k-an{fill:#aab6c8}.k-kw{fill:#fff;font-weight:600}.k-ty{fill:#c3d0e6}.k-st{fill:#9fb0c9}
+.sc-hl{fill:rgba(255,255,255,.08);animation:sc-row 8.4s steps(1) infinite}
+.sc-cur{fill:#e9edf2;animation:sc-blink 1s steps(1) infinite}
+.sc-field{fill:rgba(0,0,0,.35);stroke:rgba(255,255,255,.18)}
+.sc-res{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.14)}
+.sc-fav{fill:#e9edf2}
+.sc-favt{fill:#17181b;font-size:9px;font-weight:600;text-anchor:middle}
+.sc-title{fill:#cfdcf5;font-size:13.5px;font-weight:500}
+.sc-bar{fill:rgba(255,255,255,.14)}
+.sc-area{fill:url(#sca)}
+.sc-line{fill:none;stroke:#e9edf2;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;animation:sc-draw 5s ease-in-out infinite}
+.sc-ping{fill:#fff;animation:sc-blink 1.6s ease-in-out infinite}
+.sc-ic{fill:none;stroke:#e9edf2;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sc-fill{fill:#e9edf2}
+.sc-atom{transform-box:fill-box;transform-origin:center;animation:sc-spin 14s linear infinite}
+.sc-handle{fill:none;stroke:#aab2bf;stroke-width:13;stroke-linecap:round}
+.sc-lens{fill:rgba(170,188,220,.16);stroke:#cdd3dc;stroke-width:6}
+.sc-shine{fill:none;stroke:rgba(255,255,255,.75);stroke-width:3;stroke-linecap:round}
+.sc-f1{animation:sc-bob 6s ease-in-out infinite alternate}
+.sc-f2{animation:sc-bob 7s ease-in-out -3s infinite alternate}
+.sc-f3{animation:sc-bob 5.4s ease-in-out -1.5s infinite alternate-reverse}
+.sc-f4{animation:sc-drift 8s ease-in-out infinite alternate}
+@keyframes sc-bob{from{transform:translateY(-6px)}to{transform:translateY(7px)}}
+@keyframes sc-drift{from{transform:translate(-7px,5px)}to{transform:translate(6px,-8px)}}
+@keyframes sc-spin{to{transform:rotate(360deg)}}
+@keyframes sc-blink{50%{opacity:0}}
+@keyframes sc-draw{0%{stroke-dashoffset:1}55%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@keyframes sc-row{0%{transform:translateY(0)}14%{transform:translateY(20px)}28%{transform:translateY(40px)}42%{transform:translateY(60px)}57%{transform:translateY(80px)}71%{transform:translateY(100px)}85%{transform:translateY(120px)}}
+@media (min-width:1021px){
+  .hero-in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);column-gap:2.5rem;align-items:center}
+  .hero-text{text-align:left}
+  .hero-text h1{margin-left:0;margin-right:0;font-size:clamp(3.4rem,6.2vw,5.4rem)}
+  .hero-text h1 .role-line{justify-content:flex-start}
+  .hero-text h1 .role-line::before{display:none}
+  .hero-text .rule{margin-left:0;margin-right:0}
+  .hero-text .sub{margin-left:0;margin-right:0}
+  .hero-text .cta{justify-content:flex-start}
+  .hero-text .social.in-hero{justify-content:flex-start}
+  .scene{margin:0 0 0 auto;width:min(100%,29rem)}
+  .hero-in .hfacts,.hero-in .cue{grid-column:1/-1}
+}
+
+.grp{grid-column:1/-1;display:flex;align-items:center;gap:1rem;font-size:1.35rem;font-weight:500;letter-spacing:-.02em;margin:0}
+.grp::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.28),transparent)}
+.grp~.grp{margin-top:1.6rem}
+.services .shot{height:15rem}
+.services .shot.ide .src{font-size:.72rem}
+@media (min-width:1021px){
+  .services{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .services .b1,.services .b2,.services .b3,.services .b4,.services .b5,.services .b6{grid-column:auto}
+}
+
+.tp .skillwrap{max-width:60rem;padding:1.8rem 2rem;border-radius:22px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(155deg,rgba(255,255,255,.09),rgba(255,255,255,.025));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 22px 50px rgba(0,0,0,.4)}
+@media (max-width:640px){.tp .skillwrap{padding:1.3rem 1.1rem}}
+
+.ambient .s1{width:150px;height:150px;left:-60px;opacity:.38}
+.ambient .s2{width:190px;height:190px;right:-90px;opacity:.34}
+.ambient .s3{width:80px;height:80px;left:2vw;opacity:.3}
+.ambient .s4{width:60px;height:60px;right:2vw;opacity:.32}
+
+.pcard .pname{font:500 1.7rem/1.15 var(--sans);letter-spacing:-.025em}
+.pcard .prole{font:400 .98rem/1.4 var(--sans)}
+.paused .scene *,html.is-scrolling .scene *{animation-play-state:paused}
+@media (max-width:640px){.scene{display:none}}
+@media (prefers-reduced-motion:reduce){.scene *{animation:none!important}}
+.contact .cgrid h2{font-size:clamp(2rem,3.5vw,2.75rem);text-wrap:balance}
+
+/* Ivory pearl text */
+:root{--ink:#f7f1e6;--muted:#beb5a6}
+h1 .nm,.hfacts b,.stat strong{color:#f7f1e6}
+h1 .role-line,.sub,.rd,.about-text p,.more li,.more p,.chips li,.xhead .c,.src,.btn.dim,.jitem .yr,.tbar{color:#d9d2c6}
+.btn,.btn.dim:hover,.chips li:hover,.tab[aria-selected="true"],.dt.on,.site b,.social a,.medal .mono,.itab.on{color:#f7f1e6}
+.sub b{color:#f7f1e6}
+.role-line .caret{background:#f7f1e6}
+.band span:nth-child(even){color:rgba(247,241,230,.92)}
+.band span{-webkit-text-stroke-color:rgba(247,241,230,.34)}
+.strip span{color:#8c8477}
+.strip span:hover{color:#f7f1e6}
+.site em,.dt,.legend,.addr{color:#beb5a6}
+.form input::placeholder,.form textarea::placeholder{color:#8c8477}
+.sc-bright,.sc-code{fill:#f7f1e6}
+.sc-small{fill:#beb5a6}
+.sc-title{fill:#e9dfcd}
+
 @media (hover:none){
   .btn:hover{filter:none}
   .btn:hover .arr{transform:none}
@@ -1024,15 +1151,33 @@ body::after{mix-blend-mode:normal;opacity:.035}
     <div class="hspot" aria-hidden="true"></div>
 
     <div class="wrap hero-in">
+      <div class="hero-text">
       <p class="pill stage"><i></i>SEO Executive at Fenizo Technologies</p>
-      <h1 class="stage"><span class="sr">Gurubalan V – SEO Executive who also writes Java</span><span class="nm" aria-hidden="true">Gurubalan V</span><span class="role-line" aria-hidden="true"><span class="rl"><span id="role">SEO Executive</span><span class="caret"></span></span></span></h1>
+      <h1 class="stage"><span class="sr">Gurubalan V – SEO Executive and Full Stack Java Developer</span><span class="nm" aria-hidden="true">Gurubalan V</span><span class="role-line" aria-hidden="true"><span class="rl"><span id="role">SEO Executive</span><span class="caret"></span></span></span></h1>
       <span class="rule stage" aria-hidden="true"><i></i></span>
-      <p class="sub stage">Based in Madurai. I do <b>keyword research</b>, <b>on-page and technical SEO</b>, content and analytics, and I build full-stack apps with Java, Spring Boot and React.</p>
+      <p class="sub stage">Based in Madurai. I work on both sides of a website: <b>SEO</b> that helps people find it, and <b>full-stack development</b> with Java, Spring Boot and React that builds it.</p>
       <div class="cta stage">
         <a class="btn" href="#experience">View experience</a>
         <a class="btn dim" href="#contact">Get in touch</a>
       </div>
       <div class="stage"><ul class="social in-hero" aria-label="My profiles"><li><a href="https://www.linkedin.com/in/gurubalan-v-a95a10255/" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li><li><a href="https://github.com/Teejayguru" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.83-.26.83-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg><span>GitHub</span></a></li><li><a href="https://www.hackerrank.com/profile/Teejayguru07" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 7.5v9M15 7.5v9M9 12h6"/></svg><span>HackerRank</span></a></li><li><a href="mailto:gurubalanvbtech@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg><span>Email</span></a></li></ul></div>
+      </div>
+      <figure class="scene stage">
+        <svg viewBox="0 0 450 512" role="img" aria-label="Illustration of Java code, a search result, a performance chart and a magnifying glass">
+          <defs>
+            <linearGradient id="scg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".45" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#9aa5b3" stop-opacity=".16"/></linearGradient>
+            <linearGradient id="sca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edf2" stop-opacity=".36"/><stop offset="1" stop-color="#e9edf2" stop-opacity="0"/></linearGradient>
+          </defs>
+          <circle class="sc-ring" cx="225" cy="250" r="214"/>
+          <g class="sc-f1"><rect class="sc-shadow" x="18" y="30" width="330" height="210" rx="18"/><rect class="sc-base" x="14" y="14" width="338" height="210" rx="16"/><rect class="sc-glass" x="14" y="14" width="338" height="210" rx="16"/><circle class="sc-dot" cx="34" cy="36" r="4"/><circle class="sc-dot" cx="48" cy="36" r="4"/><circle class="sc-dot" cx="62" cy="36" r="4"/><rect class="sc-tab" x="80" y="24" width="150" height="24" rx="7"/><text class="sc-small" x="92" y="40">ProfileController.java</text><path class="sc-rule" d="M15 57H351"/><rect class="sc-hl" x="22" y="70" width="322" height="20" rx="5"/><text class="sc-num" x="34" y="84">1</text><text class="sc-code" x="52" y="84"><tspan class="k-an">@RestController</tspan></text><text class="sc-num" x="34" y="104">2</text><text class="sc-code" x="52" y="104"><tspan class="k-kw">public class</tspan> <tspan class="k-ty">ProfileController</tspan> {</text><text class="sc-num" x="34" y="124">3</text><text class="sc-code" x="70" y="124"><tspan class="k-an">@GetMapping</tspan>(<tspan class="k-st">"/api/profile"</tspan>)</text><text class="sc-num" x="34" y="144">4</text><text class="sc-code" x="70" y="144"><tspan class="k-kw">public</tspan> <tspan class="k-ty">Profile</tspan> getProfile() {</text><text class="sc-num" x="34" y="164">5</text><text class="sc-code" x="88" y="164"><tspan class="k-kw">return</tspan> service.findProfile();</text><text class="sc-num" x="34" y="184">6</text><text class="sc-code" x="70" y="184">}</text><text class="sc-num" x="34" y="204">7</text><text class="sc-code" x="52" y="204">}</text><rect class="sc-cur" x="62" y="193" width="7" height="14"/></g>
+          <g class="sc-f2"><g transform="translate(0 16)"><rect class="sc-shadow" x="20" y="360" width="234" height="132" rx="18"/><rect class="sc-base" x="16" y="344" width="242" height="132" rx="16"/><rect class="sc-glass" x="16" y="344" width="242" height="132" rx="16"/><text class="sc-small sc-bright" x="34" y="370">Search performance</text><path class="sc-rule" d="M34 400H240M34 426H240M34 452H240"/><path class="sc-area" d="M34 450C62 446 74 432 96 434S130 440 150 420S188 418 206 402S228 396 240 386V456H34Z"/><path class="sc-line" pathLength="1" d="M34 450C62 446 74 432 96 434S130 440 150 420S188 418 206 402S228 396 240 386"/><circle class="sc-ping" cx="240" cy="386" r="4"/><text class="sc-note" x="240" y="470">Illustration</text></g></g>
+          <g class="sc-f3"><rect class="sc-shadow" x="132" y="224" width="298" height="152" rx="18"/><rect class="sc-base" x="128" y="208" width="306" height="152" rx="16"/><rect class="sc-glass" x="128" y="208" width="306" height="152" rx="16"/><rect class="sc-field" x="144" y="222" width="274" height="34" rx="17"/><g class="sc-ic"><circle cx="163" cy="238" r="6"/><path d="M167.5 242.5l5 5"/></g><text class="sc-small sc-bright" x="182" y="243">seo executive madurai</text><rect class="sc-res" x="144" y="266" width="274" height="56" rx="10"/><circle class="sc-fav" cx="164" cy="285" r="10"/><text class="sc-favt" x="164" y="288">GV</text><text class="sc-small" x="182" y="283">Gurubalan V</text><text class="sc-title" x="154" y="312">SEO Executive and Java Developer</text><rect class="sc-bar" x="154" y="332" width="230" height="6" rx="3"/><rect class="sc-bar" x="154" y="344" width="168" height="6" rx="3"/></g>
+          <g class="sc-f4"><circle class="sc-shadow" cx="404" cy="91" r="31"/><circle class="sc-base" cx="404" cy="82" r="34"/><circle class="sc-glass" cx="404" cy="82" r="34"/><g class="sc-ic sc-atom"><ellipse cx="404" cy="82" rx="20" ry="7.5"/><ellipse cx="404" cy="82" rx="20" ry="7.5" transform="rotate(60 404 82)"/><ellipse cx="404" cy="82" rx="20" ry="7.5" transform="rotate(120 404 82)"/></g><circle class="sc-fill" cx="404" cy="82" r="3.4"/></g>
+          <g class="sc-f2"><circle class="sc-shadow" cx="66" cy="285" r="29"/><circle class="sc-base" cx="66" cy="276" r="32"/><circle class="sc-glass" cx="66" cy="276" r="32"/><g class="sc-ic"><ellipse cx="66" cy="265" rx="13" ry="5"/><path d="M53 265v22c0 2.8 5.8 5 13 5s13-2.2 13-5v-22M53 276c0 2.8 5.8 5 13 5s13-2.2 13-5"/></g></g>
+          <g class="sc-f1"><circle class="sc-shadow" cx="408" cy="185" r="23"/><circle class="sc-base" cx="408" cy="176" r="26"/><circle class="sc-glass" cx="408" cy="176" r="26"/><g class="sc-ic"><circle cx="400" cy="166" r="3.6"/><circle cx="400" cy="188" r="3.6"/><circle cx="418" cy="170" r="3.6"/><path d="M400 170v14M418 174c0 8-10 7-18 10"/></g></g>
+          <g class="sc-f4"><circle class="sc-shadow" cx="350" cy="426" r="40"/><path class="sc-handle" d="M376 446L416 482"/><circle class="sc-lens" cx="348" cy="418" r="42"/><path class="sc-shine" d="M322 404a30 30 0 0 1 24-17"/><g class="sc-ic"><path d="M330 432l13-13 9 8 16-19M359 408h9v9"/></g></g>
+        </svg>
+      </figure>
       <div class="hfacts stage">
         <div><b><span data-hc="300">300</span>+</b><span>HackerRank problems solved</span></div>
         <div><b>Top <span data-hc="10">10</span>%</b><span>Java skill certification</span></div>
@@ -1068,7 +1213,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
             <span class="face"><img src="photo.webp" width="960" height="1280" alt="Photo of Gurubalan V"></span>
           </div>
           <h3 class="pname">Gurubalan V</h3>
-          <p class="prole">SEO Executive, Madurai</p>
+          <p class="prole">SEO Executive and Java Developer</p>
           <div class="orn" aria-hidden="true"><i></i><b></b><i></i></div>
           <ul class="facts">
             <li style="--i:0"><svg class="fi" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></svg><b>Company</b><span class="lead"></span><span class="val">Fenizo Technologies</span></li>
@@ -1079,9 +1224,9 @@ body::after{mix-blend-mode:normal;opacity:.035}
           <div class="since"><i class="live" aria-hidden="true"></i>In current role since May 2026</div>
         </div>
         <div class="about-text">
-          <h2 class="rv">From Java developer to SEO executive</h2>
+          <h2 class="rv">I build websites and help people find them</h2>
           <p class="rv">I studied Information Technology at Coimbatore Institute of Engineering and Technology, then trained as a Full Stack Java developer and built three or more applications with Java, Spring Boot, React.js and MySQL.</p>
-          <p class="rv">In March 2026 I moved into SEO at Fenizo Technologies. Knowing how a site is built helps me find technical problems and explain them clearly to developers. Today I handle keyword research, on-page and technical SEO, content and reporting with GA4, Search Console and Clarity.</p>
+          <p class="rv">In March 2026 I joined Fenizo Technologies to work on SEO. Knowing how a site is built helps me find technical problems and fix them with developers. In that role I handle keyword research, on-page and technical SEO, content and reporting with GA4, Search Console and Clarity.</p>
           <div class="cta rv"><a class="btn" href="#contact">Work with me</a><a class="btn dim" href="#experience">See experience</a></div>
         </div>
       </div>
@@ -1090,17 +1235,18 @@ body::after{mix-blend-mode:normal;opacity:.035}
     <section id="services">
       <div class="head rv">
         <h2>What I do</h2>
-        <p class="lead">SEO is my job today. Software development is the background that makes me better at it.</p>
+        <p class="lead">Two skill sets with equal weight: getting websites found, and building them.</p>
       </div>
       <div class="services">
+        <p class="grp rv">SEO</p>
         <article class="card rv b1">
           <div class="shot win" aria-hidden="true">
             <div class="wbar"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="q">seo executive madurai</span></span></div>
             <div class="serp2">
               <div class="res">
-                <div class="site"><span class="fav">GV</span><span><b>Gurubalan V</b><em>Portfolio &rsaquo; SEO Executive</em></span></div>
-                <div class="rt">Gurubalan V &ndash; SEO Executive in Madurai | Keyword Research, Technical SEO, Java</div>
-                <div class="rd">Keyword research, on-page and technical SEO, content and analytics, plus full-stack Java development.</div>
+                <div class="site"><span class="fav">GV</span><span><b>Gurubalan V</b><em>Portfolio &rsaquo; SEO and development</em></span></div>
+                <div class="rt">Gurubalan V &ndash; SEO Executive and Full Stack Java Developer, Madurai</div>
+                <div class="rd">Technical SEO, keyword research and content, plus Java, Spring Boot, React and MySQL.</div>
                 <div class="sl"><span>About</span><span>Services</span><span>Process</span><span>Experience</span></div>
               </div>
             </div>
@@ -1140,6 +1286,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
           <p>I write and optimize blog and page content to improve organic visibility and search performance.</p>
           <ul class="chips"><li>Blog writing</li><li>Content optimization</li><li>Content strategy</li><li>WordPress</li></ul>
         </article>
+        <p class="grp rv">Development</p>
         <article class="card rv b4" style="--d:.048s">
           <div class="shot ide" aria-hidden="true">
             <div class="itabs"><span class="itab on"><i></i>ProfileController.java</span><span class="itab">application.yml</span></div>
@@ -1154,26 +1301,56 @@ body::after{mix-blend-mode:normal;opacity:.035}
 <span class="ln">9</span>}</pre>
           </div>
           <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
-          <h3>Full-stack development</h3>
-          <p>Applications with Java, Spring Boot, React.js and MySQL, including REST APIs, CRUD operations and responsive interfaces.</p>
-          <ul class="chips"><li>Java</li><li>Spring Boot</li><li>React.js</li><li>MySQL</li><li>REST APIs</li><li>Git and GitHub</li></ul>
-        </article>
-      </div>
+          <h3>Backend development</h3>
+          <p>Applications with Java and Spring Boot, built with object-oriented programming and connected to React.js front ends.</p>
+          <ul class="chips"><li>Java</li><li>Spring Boot</li><li>OOP</li><li>Python</li></ul>
+</article>
+<article class="card rv b5">
+<div class="shot resp" aria-hidden="true">
+<div class="scr desk"><i class="bar"></i><i class="hero-b"></i><span><i></i><i></i><i></i></span></div>
+<div class="scr phone"><i class="bar"></i><i class="hero-b"></i><i class="row"></i><i class="row"></i></div>
+</div>
+<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="14" height="11" rx="1.5"/><path d="M6 19h7M9.5 15v4"/><rect x="17" y="9" width="4.5" height="10" rx="1"/></svg></div>
+<h3>Frontend and responsive design</h3>
+<p>Responsive web interfaces with React.js, HTML5, CSS3, JavaScript and Bootstrap that work on phones and desktops.</p>
+<ul class="chips"><li>React.js</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>WordPress</li></ul>
+</article>
+<article class="card rv b6" style="--d:.048s">
+<div class="shot data" aria-hidden="true">
+<div class="req"><b>GET</b><span>/api/profile</span><em>200 OK</em></div>
+<div class="tbl"><span class="h">id</span><span class="h">name</span><span class="h">role</span><span>1</span><span>Gurubalan V</span><span>Java Developer</span><span>2</span><span>Gurubalan V</span><span>SEO Executive</span></div>
+<div class="ill">Illustration</div>
+</div>
+<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg></div>
+<h3>Databases and APIs</h3>
+<p>REST APIs, CRUD operations and database integration with Java and MySQL, with Git and GitHub for version control.</p>
+<ul class="chips"><li>MySQL</li><li>SQL</li><li>REST APIs</li><li>CRUD</li><li>Git and GitHub</li></ul>
+</article>
+</div>
     </section>
 
     <section id="process">
       <div class="head rv">
-        <h2>How I work on SEO</h2>
-        <p class="lead">A simple loop I repeat for every site: check, research, fix, write, measure.</p>
+        <h2>How I work</h2>
+<p class="lead">One loop for search, one for software.</p>
       </div>
-      <div class="steps" id="steps">
+      <h3 class="loop rv">SEO</h3>
+<div class="steps" id="steps">
         <div class="step rv"><span class="num">1</span><div><h3>Audit</h3><p>Review the site for technical issues and on-page gaps.</p></div></div>
         <div class="step rv" style="--d:.048s"><span class="num">2</span><div><h3>Research</h3><p>Keyword research and competitor analysis to choose what to target.</p></div></div>
         <div class="step rv" style="--d:.096s"><span class="num">3</span><div><h3>Optimize</h3><p>On-page and technical fixes, plus content optimization.</p></div></div>
         <div class="step rv" style="--d:.144s"><span class="num">4</span><div><h3>Write</h3><p>SEO blog and page content to improve organic visibility.</p></div></div>
         <div class="step rv" style="--d:.192s"><span class="num">5</span><div><h3>Measure</h3><p>Track results in GA4, Search Console and Clarity, then repeat.</p></div></div>
-      </div>
-    </section>
+</div>
+<h3 class="loop rv">Development</h3>
+<div class="steps" id="steps2">
+<div class="step rv"><span class="num">1</span><div><h3>Plan</h3><p>Work out the data and screens the project needs.</p></div></div>
+<div class="step rv" style="--d:.048s"><span class="num">2</span><div><h3>API</h3><p>Build REST APIs with Java and Spring Boot.</p></div></div>
+<div class="step rv" style="--d:.096s"><span class="num">3</span><div><h3>Database</h3><p>Connect MySQL and add CRUD operations.</p></div></div>
+<div class="step rv" style="--d:.144s"><span class="num">4</span><div><h3>Interface</h3><p>Build responsive screens with React.js.</p></div></div>
+<div class="step rv" style="--d:.192s"><span class="num">5</span><div><h3>Version</h3><p>Track and share the code with Git and GitHub.</p></div></div>
+</div>
+</section>
 
     <section id="numbers">
       <div class="stats">
@@ -1221,7 +1398,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
     <section id="projects">
       <div class="head rv">
         <h2>Projects</h2>
-        <p class="lead">SEO, web, Java and machine learning work. The pictures are illustrations.</p>
+        <p class="lead">SEO work and development projects in web, Java and machine learning. The pictures are illustrations.</p>
       </div>
       <div class="pgrid">
         <article class="card rv proj">
@@ -1284,7 +1461,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
     <section id="journey">
       <div class="head rv">
         <h2>My journey</h2>
-        <p class="lead">From school to engineering, then Java, then SEO. Swipe or use the arrows.</p>
+        <p class="lead">School, engineering, Java development and SEO. Swipe or use the arrows.</p>
       </div>
       <div class="jwrap rv">
         <div class="jscroll" id="jscroll" tabindex="0" aria-label="Career and education timeline">
@@ -1310,8 +1487,8 @@ body::after{mix-blend-mode:normal;opacity:.035}
       </div>
       <div class="tabs rv" role="tablist" aria-label="Skill groups">
         <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="p1" type="button">SEO and marketing</button>
+        <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" type="button" tabindex="-1">Full stack development</button>
         <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" type="button" tabindex="-1">Google and analytics</button>
-        <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" type="button" tabindex="-1">Web and development</button>
         <button class="tab" role="tab" id="t4" aria-selected="false" aria-controls="p4" type="button" tabindex="-1">Tools and working style</button>
       </div>
       <div class="tp on" role="tabpanel" id="p1" aria-labelledby="t1">
@@ -1320,14 +1497,14 @@ body::after{mix-blend-mode:normal;opacity:.035}
           <div class="sg"><h3>Digital marketing</h3><ul class="chips"><li>Google Ads campaigns</li><li>Website performance tracking</li><li>Content strategy</li></ul></div>
         </div>
       </div>
-      <div class="tp" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
-        <div class="skillwrap"><div class="sg wide"><h3>Google and analytics tools</h3><ul class="chips"><li>Google Analytics (GA4)</li><li>Google Search Console</li><li>Google Ads</li><li>Google Business Profile</li><li>Microsoft Clarity</li></ul></div></div>
-      </div>
       <div class="tp" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
         <div class="skillwrap">
           <div class="sg"><h3>CMS and web</h3><ul class="chips"><li>WordPress</li><li>HTML5</li><li>CSS3</li><li>React.js</li></ul></div>
           <div class="sg"><h3>Backend and programming</h3><ul class="chips"><li>Java</li><li>Spring Boot</li><li>Python</li><li>JavaScript</li><li>SQL</li></ul></div>
         </div>
+      </div>
+      <div class="tp" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <div class="skillwrap"><div class="sg wide"><h3>Google and analytics tools</h3><ul class="chips"><li>Google Analytics (GA4)</li><li>Google Search Console</li><li>Google Ads</li><li>Google Business Profile</li><li>Microsoft Clarity</li></ul></div></div>
       </div>
       <div class="tp" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
         <div class="skillwrap">
@@ -1390,7 +1567,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
     <section id="contact" class="contact">
       <div class="cgrid">
         <div>
-          <h2 class="rv">Let's talk about your search growth</h2>
+          <h2 class="rv">Let's talk about SEO or development</h2>
           <a class="mail rv" href="mailto:gurubalanvbtech@gmail.com">gurubalanvbtech@gmail.com</a>
           <div class="cinfo rv">
             <span>Phone: <a href="tel:+918270931278">+91 82709 31278</a></span>
@@ -1412,7 +1589,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
     </section>
   </div>
 </main>
-<footer><div class="wrap foot"><span>© 2026 Gurubalan V</span><ul class="social in-foot" aria-label="Profile links"><li><a href="https://www.linkedin.com/in/gurubalan-v-a95a10255/" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li><li><a href="https://github.com/Teejayguru" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.83-.26.83-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg><span>GitHub</span></a></li><li><a href="https://www.hackerrank.com/profile/Teejayguru07" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 7.5v9M15 7.5v9M9 12h6"/></svg><span>HackerRank</span></a></li><li><a href="mailto:gurubalanvbtech@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg><span>Email</span></a></li></ul><span>SEO Executive, Madurai</span></div></footer>
+<footer><div class="wrap foot"><span>© 2026 Gurubalan V</span><ul class="social in-foot" aria-label="Profile links"><li><a href="https://www.linkedin.com/in/gurubalan-v-a95a10255/" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>LinkedIn</span></a></li><li><a href="https://github.com/Teejayguru" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.83-.26.83-.58v-2.03c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg><span>GitHub</span></a></li><li><a href="https://www.hackerrank.com/profile/Teejayguru07" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 7.5v9M15 7.5v9M9 12h6"/></svg><span>HackerRank</span></a></li><li><a href="mailto:gurubalanvbtech@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg><span>Email</span></a></li></ul><span>SEO and Java development, Madurai</span></div></footer>
 
 <script>
 (function(){
@@ -1429,7 +1606,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
       return c===' '?'<span class="ch sp" style="--k:'+i+'">&nbsp;</span>':'<span class="ch" style="--k:'+i+'">'+c+'</span>';
     }).join('');
   }
-  var roles=['SEO Executive','Keyword Researcher','Technical SEO','Blog Writer','Full Stack Java Developer'];
+  var roles=['SEO Executive','Full Stack Java Developer','Technical SEO','Spring Boot and React','Keyword Research','REST APIs and MySQL'];
   function cycleRoles(){
     var r=0, n=roles[0].length, del=true;
     (function tick(){
@@ -1454,11 +1631,11 @@ body::after{mix-blend-mode:normal;opacity:.035}
     top.classList.toggle('stuck',y>30);
     if(y<260&&window.__setActive) window.__setActive(null);
     btt.classList.toggle('show',y>700);
-    var st=document.getElementById('steps');
-    if(st&&!st.classList.contains('auto')){
+    Array.prototype.forEach.call(document.querySelectorAll('.steps'),function(st){
+      if(st.classList.contains('auto'))return;
       var sr=st.getBoundingClientRect(), vh=window.innerHeight;
       st.style.setProperty('--sp',Math.max(0,Math.min(1,(vh*.75-sr.top)/(sr.height+vh*.1))).toFixed(3));
-    }
+    });
     if(!reduce&&y<1200) hero.style.setProperty('--py',(y*.18).toFixed(1));
   }
   var ticking=false, scrollT=0;
@@ -1769,8 +1946,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
 
   if(!reduce){
     /* process steps light up in turn */
-    var stepsEl=$('#steps');
-    if(stepsEl){
+    $$('.steps').forEach(function(stepsEl){
       var ss=watch(stepsEl,.35), sl=$$('.step',stepsEl), si=0;
       var paint=function(){
         sl.forEach(function(el,k){el.classList.toggle('done',k<si);el.classList.toggle('act',k===si)});
@@ -1780,7 +1956,7 @@ body::after{mix-blend-mode:normal;opacity:.035}
       paint();
       sl.forEach(function(el,k){el.addEventListener('click',function(){si=k;paint();ss.hold=Date.now()+7000})});
       setInterval(function(){if(!live(ss))return;si=si>=sl.length-1?0:si+1;paint()},1150);
-    }
+    });
 
     /* journey slides forward, then returns to the start */
     var jw=$('.jwrap');
